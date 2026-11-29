@@ -1,0 +1,171 @@
+{
+  "frequency_Hz": 6000000000,
+  "payload_sha256": "4d49b3aba432ce1d60a49c5b41495b6d07c1b75a2977cd11a21e6bb8ba86bbac",
+  "csv_sha256": "3254c329c76f846277091d482d2299f6634fca578441d3c7ceb21a0030b7ac4c",
+  "sources": {
+    "l0_a0_patterned": {
+      "receipt_sha256": "5960c47ea34f717a2e9a5b0659a9f6d45f69d9919ac26b9e7c0ac234c523bed2",
+      "raw_S_sha256": "0c811692680278b2d06b59745678c10edee19e21a1e941f56cd58bdbaea3d6cd"
+    },
+    "l0_a0_straight": {
+      "receipt_sha256": "43041897829aec8593ae24b5773b947c77e2063bd1c62aa44653327ff2a972ab",
+      "raw_S_sha256": "dc2eec75d3509552c503ea034d66defecc26d5894c2ff090132ade221851b839"
+    },
+    "l0_a45_patterned": {
+      "receipt_sha256": "fcc6b3aed4dc9fcda554c9b8f9a5ec785741fa2f008334464bbe45a21ce784ef",
+      "raw_S_sha256": "91491bde8f9691329b1a1b036f692ac176592ca619c4fd5d7805feaa5156a1d0"
+    },
+    "l0_a45_straight": {
+      "receipt_sha256": "f8614fcfd596d2f2cf62c5fbed506da2e2478af471b8547910cfea0b3eb8e7a4",
+      "raw_S_sha256": "45439b6068127bca91c93b33b68d16d24621a8bb117c3c1e563b22dd2636c20f"
+    },
+    "l1_a0_patterned": {
+      "receipt_sha256": "db15f2476389e05da343f08e40e6816ffcd3d961c74740ea41b646faecba634c",
+      "raw_S_sha256": "f66b7fbcfa735d311bd0291a35633eb362d3504902139d169e8cb37c6253b908"
+    },
+    "l1_a0_straight": {
+      "receipt_sha256": "43041897829aec8593ae24b5773b947c77e2063bd1c62aa44653327ff2a972ab",
+      "raw_S_sha256": "dc2eec75d3509552c503ea034d66defecc26d5894c2ff090132ade221851b839"
+    },
+    "l1_a45_patterned": {
+      "receipt_sha256": "2e4e03d70472b9acfee48df862634468bfebf08202381ace02b4714407238d12",
+      "raw_S_sha256": "f529b1e4424cd2a48522b19166f35ff99b13e3826fe040affcfd17e455c79fed"
+    },
+    "l1_a45_straight": {
+      "receipt_sha256": "f8614fcfd596d2f2cf62c5fbed506da2e2478af471b8547910cfea0b3eb8e7a4",
+      "raw_S_sha256": "45439b6068127bca91c93b33b68d16d24621a8bb117c3c1e563b22dd2636c20f"
+    },
+    "l2_a0_patterned": {
+      "receipt_sha256": "560117c756471135a9be45e4c4a174f6b123f1bcab6d95471c736762936bf100",
+      "raw_S_sha256": "ea446a9c7fced6d3584331d2358264b966e3d10799c5c57fd15f79000d269657"
+    },
+    "l2_a0_straight": {
+      "receipt_sha256": "446d488287703456b9afbdb47658613f614ef7fcc52d378e7a166ad5f163d2c2",
+      "raw_S_sha256": "f2a089a339e747dbcfa4f336dae7dd6c3e9a6937993b15ef204b7ef3a70e6278"
+    },
+    "l2_a45_patterned": {
+      "receipt_sha256": "0796391d549030fa5d80d17420f57d25ea764eaa24ecddd161cd112b1cc62a57",
+      "raw_S_sha256": "0233d9d103890b7b8ced6923ffd6394af0624b66166b3ce5aaa876649cdea8c4"
+    },
+    "l2_a45_straight": {
+      "receipt_sha256": "0391bbc1e214f6f22c80b7e1a871f39aa1abc515cb5e5e27cc7ac4b0899df926",
+      "raw_S_sha256": "5a65bb75460c99e14de169b33292b2c680d8aabaf23925b3963296509e64fd9e"
+    }
+  },
+  "keys": {
+    "l0_a0_patterned": {
+      "modes": 14,
+      "left_index": 7,
+      "right_index": 7,
+      "mesh": "H43",
+      "kind": "patterned",
+      "orientation": "[100]"
+    },
+    "l0_a0_straight": {
+      "modes": 14,
+      "left_index": 7,
+      "right_index": 7,
+      "mesh": "H43",
+      "kind": "straight",
+      "orientation": "[100]"
+    },
+    "l0_a45_patterned": {
+      "modes": 15,
+      "left_index": 8,
+      "right_index": 8,
+      "mesh": "H43",
+      "kind": "patterned",
+      "orientation": "[110]"
+    },
+    "l0_a45_straight": {
+      "modes": 15,
+      "left_index": 8,
+      "right_index": 8,
+      "mesh": "H43",
+      "kind": "straight",
+      "orientation": "[110]"
+    },
+    "l1_a0_patterned": {
+      "modes": 14,
+      "left_index": 7,
+      "right_index": 7,
+      "mesh": "H34 same trace",
+      "kind": "patterned",
+      "orientation": "[100]"
+    },
+    "l1_a0_straight": {
+      "modes": 14,
+      "left_index": 7,
+      "right_index": 7,
+      "mesh": "H34 same trace",
+      "kind": "straight",
+      "orientation": "[100]"
+    },
+    "l1_a45_patterned": {
+      "modes": 15,
+      "left_index": 8,
+      "right_index": 8,
+      "mesh": "H34 same trace",
+      "kind": "patterned",
+      "orientation": "[110]"
+    },
+    "l1_a45_straight": {
+      "modes": 15,
+      "left_index": 8,
+      "right_index": 8,
+      "mesh": "H34 same trace",
+      "kind": "straight",
+      "orientation": "[110]"
+    },
+    "l2_a0_patterned": {
+      "modes": 14,
+      "left_index": 7,
+      "right_index": 7,
+      "mesh": "H34 finer trace",
+      "kind": "patterned",
+      "orientation": "[100]"
+    },
+    "l2_a0_straight": {
+      "modes": 14,
+      "left_index": 7,
+      "right_index": 7,
+      "mesh": "H34 finer trace",
+      "kind": "straight",
+      "orientation": "[100]"
+    },
+    "l2_a45_patterned": {
+      "modes": 15,
+      "left_index": 8,
+      "right_index": 8,
+      "mesh": "H34 finer trace",
+      "kind": "patterned",
+      "orientation": "[110]"
+    },
+    "l2_a45_straight": {
+      "modes": 15,
+      "left_index": 8,
+      "right_index": 8,
+      "mesh": "H34 finer trace",
+      "kind": "straight",
+      "orientation": "[110]"
+    }
+  },
+  "contrast": {
+    "H43": {
+      "dB_110_over_100": 0.6610718045486605,
+      "margin_110_over_100": -6.550641571920909,
+      "margin_100_over_110": -7.891485539606751
+    },
+    "H34 same trace": {
+      "dB_110_over_100": 0.6425315691288507,
+      "margin_110_over_100": -6.582640236165747,
+      "margin_100_over_110": -7.888650000311447
+    },
+    "H34 finer trace": {
+      "dB_110_over_100": 0.6404175187790067,
+      "margin_110_over_100": -6.586421519548403,
+      "margin_100_over_110": -7.888474140643401
+    }
+  },
+  "scope": "Paired fixed-frequency lossless model, no assertion about the rest of the sweep"
+}
