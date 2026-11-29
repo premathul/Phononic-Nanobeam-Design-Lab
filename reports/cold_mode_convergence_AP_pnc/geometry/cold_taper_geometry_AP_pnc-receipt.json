@@ -1,0 +1,14 @@
+{
+  "scope": "Geometry schematic from actual model input; no fabrication or field data.",
+  "geometry_csv_sha256": "2c44d944ca9a161a5571a145d129972bb808e3e038f20765ea915f5ce0020771",
+  "plot_source_sha256": "4595bc6d1c36ca320dd609ecf1a8aff97eac145c100849d658d447d28aa6c3b3",
+  "length_um": 16.65,
+  "width_um": 1.0,
+  "thickness_um": 0.1,
+  "holes": 26,
+  "outputs_sha256": {
+    "cold_taper_geometry_AP_pnc.svg": "1e074f975e2927a826f95f778dab57aa7de26f62413f979d2b447e02db89c2cc",
+    "cold_taper_geometry_AP_pnc.png": "b1a9442477c23640a031f16c3260efd3b06b7ad74ddb9dd10f12068c8c9b4cc3",
+    "cold_taper_geometry_AP_pnc.pdf": "a548ed4c1b3dd5c98ad82391a4dd0080097635dc373630306e8c161b1d1dd416"
+  }
+}
