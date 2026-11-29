@@ -1,0 +1,278 @@
+{
+  "scope": "Bidirectional 1 MHz lead-only continuation on 20x3. No taper S is inferred.",
+  "frequency_kHz": [
+    5925000,
+    5926000,
+    5927000,
+    5928000,
+    5929000,
+    5930000
+  ],
+  "angle_deg": 45,
+  "source": "eee45371b27451675d4bee9d69580325dfebc316ccab3cba1a803caccfa3974a",
+  "lead": "cfaff6235201edc5b971904b62b5c17b4eaaac2467e3c0655a84d70d4cd73833",
+  "endpoint_sha256": {
+    "5925000": "06f96ba7e4d5b23e35804f35e6b4fbae76d231581a5ce3e359ac4e98f0345bd0",
+    "5930000": "0e77551a37fc860e4a9849428755615aeeafcccff64dac93cf2ad02eb0b67396"
+  },
+  "modes": {
+    "5925000": {
+      "forward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": null,
+          "margin": null,
+          "k_rad_m": 13696278.065671545,
+          "count": 15,
+          "reciprocal_overlap": 1.0000000000000016
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": null,
+          "margin": null,
+          "k_rad_m": 2761137.5882078405,
+          "count": 15,
+          "reciprocal_overlap": 1.0000000000000007
+        }
+      },
+      "max_relative_eigen_residual": 3.3110974687534287e-15,
+      "backward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": 0.9999999989812627,
+          "margin": 0.8520281316105738,
+          "k_rad_m": 13696278.065671545,
+          "count": 15,
+          "reciprocal_overlap": 1.0000000000000016
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": 0.9999999302877248,
+          "margin": 0.8423705764986352,
+          "k_rad_m": 2761137.5882078405,
+          "count": 15,
+          "reciprocal_overlap": 1.0000000000000007
+        }
+      }
+    },
+    "5926000": {
+      "forward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": 0.9999999989812629,
+          "margin": 0.852102767605603,
+          "k_rad_m": 13698811.452043617,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999992
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": 0.9999999302877253,
+          "margin": 0.8421965627944126,
+          "k_rad_m": 2765236.6804432664,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999994
+        }
+      },
+      "max_relative_eigen_residual": 3.3950561268579184e-15,
+      "backward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": 0.9999999989815335,
+          "margin": 0.8520436277481496,
+          "k_rad_m": 13698811.452043617,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999992
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": 0.9999999303688247,
+          "margin": 0.8422968026212692,
+          "k_rad_m": 2765236.6804432664,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999994
+        }
+      }
+    },
+    "5927000": {
+      "forward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": 0.9999999989815331,
+          "margin": 0.8521182426063507,
+          "k_rad_m": 13701344.760560619,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999996
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": 0.9999999303688244,
+          "margin": 0.8421226181672383,
+          "k_rad_m": 2769331.0664482773,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999999
+        }
+      },
+      "max_relative_eigen_residual": 3.1637056571186456e-15,
+      "backward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": 0.9999999989818046,
+          "margin": 0.8520591149623855,
+          "k_rad_m": 13701344.760560619,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999996
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": 0.9999999304492466,
+          "margin": 0.8422229013237374,
+          "k_rad_m": 2769331.0664482773,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999999
+        }
+      }
+    },
+    "5928000": {
+      "forward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": 0.9999999989818043,
+          "margin": 0.8521337087004729,
+          "k_rad_m": 13703877.991269005,
+          "count": 15,
+          "reciprocal_overlap": 1.0000000000000004
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": 0.9999999304492463,
+          "margin": 0.8420485459021514,
+          "k_rad_m": 2773420.7678427687,
+          "count": 15,
+          "reciprocal_overlap": 1.0
+        }
+      },
+      "max_relative_eigen_residual": 3.0392577411774254e-15,
+      "backward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": 0.9999999989820757,
+          "margin": 0.8520745932558058,
+          "k_rad_m": 13703877.991269005,
+          "count": 15,
+          "reciprocal_overlap": 1.0000000000000004
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": 0.9999999305289922,
+          "margin": 0.8421488725323049,
+          "k_rad_m": 2773420.7678427687,
+          "count": 15,
+          "reciprocal_overlap": 1.0
+        }
+      }
+    },
+    "5929000": {
+      "forward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": 0.9999999989820761,
+          "margin": 0.852149165890693,
+          "k_rad_m": 13706411.144220227,
+          "count": 15,
+          "reciprocal_overlap": 1.0000000000000004
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": 0.9999999305289929,
+          "margin": 0.8419743459246172,
+          "k_rad_m": 2777505.806096563,
+          "count": 15,
+          "reciprocal_overlap": 0.999999999999999
+        }
+      },
+      "max_relative_eigen_residual": 3.3708774274037303e-15,
+      "backward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": 0.9999999989823463,
+          "margin": 0.8520900626311789,
+          "k_rad_m": 13706411.144220227,
+          "count": 15,
+          "reciprocal_overlap": 1.0000000000000004
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": 0.9999999306080685,
+          "margin": 0.8420747161728476,
+          "k_rad_m": 2777505.806096563,
+          "count": 15,
+          "reciprocal_overlap": 0.999999999999999
+        }
+      }
+    },
+    "5930000": {
+      "forward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": 0.9999999989823461,
+          "margin": 0.8521646141794923,
+          "k_rad_m": 13708944.219461367,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999996
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": 0.9999999306080685,
+          "margin": 0.8419000181598647,
+          "k_rad_m": 2781586.2025317936,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999989
+        }
+      },
+      "max_relative_eigen_residual": 2.940019784077972e-15,
+      "backward": {
+        "extensional": {
+          "positive_order": 8,
+          "negative_order": 8,
+          "overlap": null,
+          "margin": null,
+          "k_rad_m": 13708944.219461367,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999996
+        },
+        "extra": {
+          "positive_order": 0,
+          "negative_order": 0,
+          "overlap": null,
+          "margin": null,
+          "k_rad_m": 2781586.2025317936,
+          "count": 15,
+          "reciprocal_overlap": 0.9999999999999989
+        }
+      }
+    }
+  }
+}

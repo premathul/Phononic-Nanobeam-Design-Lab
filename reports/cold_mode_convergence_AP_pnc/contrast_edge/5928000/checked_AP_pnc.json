@@ -1,0 +1,89 @@
+{
+  "frequency_kHz": 5928000,
+  "scope": "H34 common 20x3 trace at one sample, no interval claim.",
+  "contrast_dB": 9.91120031522708,
+  "contrast_margin": -0.017544521413208725,
+  "source_sha256": "4e3946593db7b4cf3684f7fc547feb8e8ac36951d0b18b8d809d031290438f06",
+  "orientations": {
+    "0": {
+      "taper": {
+        "metrics": {
+          "left": {
+            "intended_power": 0.08668557454462676,
+            "total_transmitted": 0.12040754129046857,
+            "total_reflected": 0.8795924587096299,
+            "transmitted_conversion": 0.03372196674584179
+          },
+          "right": {
+            "intended_power": 0.0866855745446198,
+            "total_transmitted": 0.12041600660744667,
+            "total_reflected": 0.8795839933926144,
+            "transmitted_conversion": 0.033730432062826866
+          }
+        },
+        "unitarity_defect": 1.7743937963334626e-10,
+        "raw_sha256": "b391c0782fbcc3531fa78bb00aed0fd4bdeb5a440ff98e9e4c355a48282fdcf5",
+        "receipt_sha256": "a26a6cf701fab9af9b118667a9231beeac4035c70018d8901741f7330874832f"
+      },
+      "straight": {
+        "metrics": {
+          "left": {
+            "intended_power": 0.9999999999999247,
+            "total_transmitted": 0.9999999999999969,
+            "total_reflected": 4.653754031296965e-15,
+            "transmitted_conversion": 7.209015985537826e-14
+          },
+          "right": {
+            "intended_power": 0.9999999999999192,
+            "total_transmitted": 0.9999999999999913,
+            "total_reflected": 4.653753918127466e-15,
+            "transmitted_conversion": 7.20901588343058e-14
+          }
+        },
+        "unitarity_defect": 3.597025087859606e-12,
+        "raw_sha256": "1b0694f955dfa48663466a846335e791d04e8c059c49cea138617f371c94904c",
+        "receipt_sha256": "7d64b45bf53b9083d7c1659bdc17bdb84f9db31d4a8bb862356542cce8f44ded"
+      }
+    },
+    "45": {
+      "taper": {
+        "metrics": {
+          "left": {
+            "intended_power": 0.8493112240330589,
+            "total_transmitted": 0.913644054455804,
+            "total_reflected": 0.08635594554419006,
+            "transmitted_conversion": 0.06433283042274521
+          },
+          "right": {
+            "intended_power": 0.8493112240330625,
+            "total_transmitted": 0.9136488077547746,
+            "total_reflected": 0.08635119224522202,
+            "transmitted_conversion": 0.06433758372171237
+          }
+        },
+        "unitarity_defect": 1.3510457707468096e-11,
+        "raw_sha256": "5c35e517520a536181cd3bcefa8a2d843fa6f572aa2528cb1028059ac56fd3a1",
+        "receipt_sha256": "f7f0e87196ec3531ab166100c31d4a5993823cff262f499a28ed43ccda3aed8b"
+      },
+      "straight": {
+        "metrics": {
+          "left": {
+            "intended_power": 0.9999999999999216,
+            "total_transmitted": 0.9999999999999218,
+            "total_reflected": 7.815006422459756e-14,
+            "transmitted_conversion": 2.3215228473402925e-16
+          },
+          "right": {
+            "intended_power": 0.9999999999999216,
+            "total_transmitted": 0.9999999999999218,
+            "total_reflected": 7.81500641960439e-14,
+            "transmitted_conversion": 2.321522719978551e-16
+          }
+        },
+        "unitarity_defect": 4.943193359464262e-12,
+        "raw_sha256": "1b7d6a862bd81320ed53e3976193628cf61698a80eb0d6dfd57656645111eb77",
+        "receipt_sha256": "303e1806d6e7eef9f84511614b07b8c2437f7dbe27a27be17e05dbb808a3b34f"
+      }
+    }
+  }
+}
