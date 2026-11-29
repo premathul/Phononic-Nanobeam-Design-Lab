@@ -1,0 +1,178 @@
+[
+  {
+    "frequency_Hz": 5925000000,
+    "mesh": "H43/20x3/rim40",
+    "scope": "One paired sampled frequency; no interval assertion.",
+    "array_sha256_little_endian_c128": {
+      "straight_0": "a51fee2ec1cdbc503346738a81385a88e9ae2c4572d53fd2d7ae20c6e2eb465f",
+      "taper_0": "cde3daf4293292811f44ce06ccbc04bfd9f8ec555dbca506565ed38eb5993082",
+      "straight_45": "ed0dd0cd6ba4ebb3b2a746f356c6755ce6c4d7e2859d993a80d1bd4a18baa8d1",
+      "taper_45": "faabe89128c0d152bf3d61a23bed541a5d2360fede7783e95f9c3206ff974b32"
+    },
+    "raw_sha256": "d0258489a8acc80f34d9a9a040e29395bc3e5aa3895159e31d4a95fcfc4c1deb",
+    "receipt_sha256": "7bdbc5b14bbddf578a430c13e0d3e9dba85cff7b240d4ab2bb9fa951dc7cfb7d",
+    "contrast_dB": 11.147220540490908,
+    "powers": {
+      "straight_0": {
+        "left": {
+          "intended": 0.9999999999999258,
+          "transmitted": 0.9999999999999928,
+          "reflected": 7.538838374336125e-15,
+          "other_mode_T": 6.694644838489694e-14,
+          "extra_T": 6.337501472506734e-28,
+          "extra_R": 1.553220045844993e-28
+        },
+        "right": {
+          "intended": 0.9999999999999167,
+          "transmitted": 0.9999999999999837,
+          "reflected": 7.538836638825899e-15,
+          "other_mode_T": 6.694644838489694e-14,
+          "extra_T": 1.7188132670804765e-28,
+          "extra_R": 5.336910140836732e-29
+        }
+      },
+      "taper_0": {
+        "left": {
+          "intended": 0.06513495426865654,
+          "transmitted": 0.09433365154082474,
+          "reflected": 0.9056663484591485,
+          "other_mode_T": 0.0291986972721682,
+          "extra_T": 3.565483840192446e-10,
+          "extra_R": 7.267354484561892e-10
+        },
+        "right": {
+          "intended": 0.06513495426861712,
+          "transmitted": 0.09429538108765131,
+          "reflected": 0.905704618912287,
+          "other_mode_T": 0.02916042681903419,
+          "extra_T": 1.9965247305439687e-09,
+          "extra_R": 7.366696475987116e-09
+        }
+      },
+      "straight_45": {
+        "left": {
+          "intended": 0.9999999999999223,
+          "transmitted": 0.9999999999999225,
+          "reflected": 8.504542079821009e-14,
+          "other_mode_T": 2.220446049250313e-16,
+          "extra_T": 7.003958099854546e-20,
+          "extra_R": 9.76491199058835e-18
+        },
+        "right": {
+          "intended": 0.9999999999999285,
+          "transmitted": 0.9999999999999287,
+          "reflected": 8.504542017870378e-14,
+          "other_mode_T": 2.220446049250313e-16,
+          "extra_T": 7.003714413288585e-20,
+          "extra_R": 9.765023609982119e-18
+        }
+      },
+      "taper_45": {
+        "left": {
+          "intended": 0.8482740209726246,
+          "transmitted": 0.913151035193303,
+          "reflected": 0.08684896480671611,
+          "other_mode_T": 0.06487701422067838,
+          "extra_T": 0.018530119359719932,
+          "extra_R": 0.03697467303119608
+        },
+        "right": {
+          "intended": 0.8482740209726021,
+          "transmitted": 0.913147721913393,
+          "reflected": 0.08685227808660233,
+          "other_mode_T": 0.06487370094079092,
+          "extra_T": 0.018542102673891083,
+          "extra_R": 0.03696870285138768
+        }
+      }
+    }
+  },
+  {
+    "frequency_Hz": 5930000000,
+    "mesh": "H43/20x3/rim40",
+    "scope": "One paired sampled frequency; no interval assertion.",
+    "array_sha256_little_endian_c128": {
+      "straight_0": "abcfd89c750490e2760bb283c6c8c825c79b4865545c24d8e950e61a63efbf6f",
+      "taper_0": "19e0a774497fbb97b75499191f397554a6ca1ef2f152c148eb2819ae9f70e6bf",
+      "straight_45": "5868298134f0a726cf50d2bb46cd2779d51b038f2e514085a9b17429cfca0629",
+      "taper_45": "7d6f7233b718247c0db2c89457f357f72c001d4d1f73207d9a13d4d3667969cf"
+    },
+    "raw_sha256": "cb7e6a59d99887b26f15cd9b7b923aa8504d47d8dbe635659a9df277877a2a05",
+    "receipt_sha256": "fe5d389bf7449d4e5742d49fd4e9d4e089cdb7e4ac64bf143d4acf559d9aa007",
+    "contrast_dB": 9.593903036462772,
+    "powers": {
+      "straight_0": {
+        "left": {
+          "intended": 0.9999999999999243,
+          "transmitted": 1.0,
+          "reflected": 3.092222832125168e-15,
+          "other_mode_T": 7.571721027943568e-14,
+          "extra_T": 1.241439475703621e-28,
+          "extra_R": 5.973495786852151e-28
+        },
+        "right": {
+          "intended": 0.9999999999999265,
+          "transmitted": 1.000000000000002,
+          "reflected": 3.0922244349550736e-15,
+          "other_mode_T": 7.549516567451064e-14,
+          "extra_T": 5.014738030440778e-28,
+          "extra_R": 5.75682435497884e-28
+        }
+      },
+      "taper_0": {
+        "left": {
+          "intended": 0.0933549136397589,
+          "transmitted": 0.128563855669469,
+          "reflected": 0.8714361443306816,
+          "other_mode_T": 0.035208942029710116,
+          "extra_T": 1.6217938755519635e-10,
+          "extra_R": 1.0002549135734683e-09
+        },
+        "right": {
+          "intended": 0.09335491363980317,
+          "transmitted": 0.12852549611937292,
+          "reflected": 0.8714745038806961,
+          "other_mode_T": 0.03517058247956975,
+          "extra_T": 1.411717877932489e-09,
+          "extra_R": 8.41231595952944e-09
+        }
+      },
+      "straight_45": {
+        "left": {
+          "intended": 0.9999999999999247,
+          "transmitted": 0.999999999999925,
+          "reflected": 7.235600009814463e-14,
+          "other_mode_T": 2.220446049250313e-16,
+          "extra_T": 2.65280379619118e-19,
+          "extra_R": 7.56994811074505e-18
+        },
+        "right": {
+          "intended": 0.9999999999999334,
+          "transmitted": 0.9999999999999336,
+          "reflected": 7.23559994446055e-14,
+          "other_mode_T": 2.220446049250313e-16,
+          "extra_T": 2.652951677219766e-19,
+          "extra_R": 7.56994746944204e-18
+        }
+      },
+      "taper_45": {
+        "left": {
+          "intended": 0.8502124988460082,
+          "transmitted": 0.9142970897087581,
+          "reflected": 0.08570291029127304,
+          "other_mode_T": 0.06408459086274987,
+          "extra_T": 0.019058349482413275,
+          "extra_R": 0.03471846626140279
+        },
+        "right": {
+          "intended": 0.8502124988459736,
+          "transmitted": 0.914295434617479,
+          "reflected": 0.08570456538252086,
+          "other_mode_T": 0.06408293577150537,
+          "extra_T": 0.019069667811903782,
+          "extra_R": 0.03471390874196343
+        }
+      }
+    }
+  }
+]
