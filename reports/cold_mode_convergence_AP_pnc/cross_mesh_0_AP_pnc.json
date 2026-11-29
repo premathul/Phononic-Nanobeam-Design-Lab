@@ -1,0 +1,73 @@
+{
+  "angle": 0,
+  "frequency_Hz": 6000000000.0,
+  "dof": [
+    861,
+    1215
+  ],
+  "source": "6f64979fc31c0d06357a9e8004412a5ab5a5e48ed6e98c9879eb55663803dd8d",
+  "gram_code": "8f8cd0c9c16f4233ae214396cec1be405013aed82e6a45b88e34dcb22ba32dc6",
+  "track_pin": "8d8b0dec0e97d62151bf0b89e0e903217e8edaf7afd502774dbfa8046fe9b462",
+  "lead_pin": "cfaff6235201edc5b971904b62b5c17b4eaaac2467e3c0655a84d70d4cd73833",
+  "area": {
+    "overlap_parent_pairs": 636,
+    "width_thickness_m": [
+      1e-06,
+      1e-07
+    ],
+    "unit_square_area": 1.0,
+    "max_coarse_parent_area_error": 1.214306433183765e-17,
+    "max_fine_parent_area_error": 6.938893903907228e-18
+  },
+  "mass_checks": {
+    "native_self_gram_relative_errors": [
+      2.7618545239086907e-15,
+      2.9639019273508504e-15
+    ],
+    "analytic_common_trace_overlap_abs": 1.0
+  },
+  "mode_count": [
+    14,
+    14
+  ],
+  "rows": {
+    "extensional": {
+      "coarse_rank": [
+        7,
+        7
+      ],
+      "fine_rank": [
+        7,
+        7
+      ],
+      "positive_overlap": 0.9999998750087593,
+      "positive_runner": 0.2463583199577805,
+      "negative_overlap": 0.9999998750087593,
+      "negative_runner": 0.2463583199577805,
+      "coarse_k": 12963185.836889734,
+      "fine_k": 12963357.062496472,
+      "fine_reciprocal_overlap": 1.0,
+      "coarse_relative_eigen_residual": 2.732434564463115e-15,
+      "fine_relative_eigen_residual": 4.931496323856783e-15
+    },
+    "extra": {
+      "coarse_rank": [
+        0,
+        0
+      ],
+      "fine_rank": [
+        0,
+        0
+      ],
+      "positive_overlap": 0.9999996760638484,
+      "positive_runner": 0.26023788168190615,
+      "negative_overlap": 0.9999996760638484,
+      "negative_runner": 0.26023788168190615,
+      "coarse_k": 2772828.6641782667,
+      "fine_k": 2773041.4247858576,
+      "fine_reciprocal_overlap": 1.0,
+      "coarse_relative_eigen_residual": 2.732434564463115e-15,
+      "fine_relative_eigen_residual": 4.931496323856783e-15
+    }
+  }
+}

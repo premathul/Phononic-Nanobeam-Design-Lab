@@ -1,0 +1,73 @@
+{
+  "angle": 45,
+  "frequency_Hz": 6000000000.0,
+  "dof": [
+    861,
+    1215
+  ],
+  "source": "6f64979fc31c0d06357a9e8004412a5ab5a5e48ed6e98c9879eb55663803dd8d",
+  "gram_code": "8f8cd0c9c16f4233ae214396cec1be405013aed82e6a45b88e34dcb22ba32dc6",
+  "track_pin": "389216f2f85ea4b53aacaabfd20c9897697fe1f6d86a99c755acf94e389ff22f",
+  "lead_pin": "cfaff6235201edc5b971904b62b5c17b4eaaac2467e3c0655a84d70d4cd73833",
+  "area": {
+    "overlap_parent_pairs": 636,
+    "width_thickness_m": [
+      1e-06,
+      1e-07
+    ],
+    "unit_square_area": 1.0,
+    "max_coarse_parent_area_error": 1.214306433183765e-17,
+    "max_fine_parent_area_error": 6.938893903907228e-18
+  },
+  "mass_checks": {
+    "native_self_gram_relative_errors": [
+      2.7618545239086907e-15,
+      2.9639019273508504e-15
+    ],
+    "analytic_common_trace_overlap_abs": 1.0
+  },
+  "mode_count": [
+    15,
+    15
+  ],
+  "rows": {
+    "extensional": {
+      "coarse_rank": [
+        8,
+        8
+      ],
+      "fine_rank": [
+        8,
+        8
+      ],
+      "positive_overlap": 0.9999996980463485,
+      "positive_runner": 0.14680434517682442,
+      "negative_overlap": 0.9999996980463485,
+      "negative_runner": 0.14680434517682442,
+      "coarse_k": 13886069.268676119,
+      "fine_k": 13886597.382109739,
+      "fine_reciprocal_overlap": 1.0000000000000002,
+      "coarse_relative_eigen_residual": 2.8954803872887555e-15,
+      "fine_relative_eigen_residual": 5.0010870120938695e-15
+    },
+    "extra": {
+      "coarse_rank": [
+        0,
+        0
+      ],
+      "fine_rank": [
+        0,
+        0
+      ],
+      "positive_overlap": 0.9999986332242692,
+      "positive_runner": 0.16358729018924567,
+      "negative_overlap": 0.9999986332242692,
+      "negative_runner": 0.16358729018924567,
+      "coarse_k": 3056809.146077343,
+      "fine_k": 3057418.4087211792,
+      "fine_reciprocal_overlap": 1.0000000000000002,
+      "coarse_relative_eigen_residual": 2.8954803872887555e-15,
+      "fine_relative_eigen_residual": 5.0010870120938695e-15
+    }
+  }
+}
