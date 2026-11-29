@@ -1,0 +1,33 @@
+{
+  "frequency_Hz": 6000000000,
+  "archived_raw_sha256": "4d49b3aba432ce1d60a49c5b41495b6d07c1b75a2977cd11a21e6bb8ba86bbac",
+  "rebuilt_raw_sha256": "2978ddb509b9e3bb711881c67fde881f0f356497c5f35c50af12ef7d87351050",
+  "scope": "Same-mesh single-anchor direct index audit; not a cross-frequency phase gauge.",
+  "robust_entry_min_abs": 1e-05,
+  "checks": {
+    "taper_0": {
+      "max_absolute_complex_entry_difference": 5.232519395881709e-12,
+      "max_absolute_amplitude_difference": 1.9821366770145232e-12,
+      "robust_cycle_count": 134410,
+      "max_robust_cycle_phase_rad": 5.981717826452017e-08
+    },
+    "straight_0": {
+      "max_absolute_complex_entry_difference": 8.474191468337993e-12,
+      "max_absolute_amplitude_difference": 2.1968409143382056e-12,
+      "robust_cycle_count": 0,
+      "max_robust_cycle_phase_rad": null
+    },
+    "taper_45": {
+      "max_absolute_complex_entry_difference": 2.117715497359398e-13,
+      "max_absolute_amplitude_difference": 1.3443391365386415e-13,
+      "robust_cycle_count": 176163,
+      "max_robust_cycle_phase_rad": 3.9594704651726525e-09
+    },
+    "straight_45": {
+      "max_absolute_complex_entry_difference": 8.582928628711289e-12,
+      "max_absolute_amplitude_difference": 6.636189383851753e-13,
+      "robust_cycle_count": 0,
+      "max_robust_cycle_phase_rad": null
+    }
+  }
+}
