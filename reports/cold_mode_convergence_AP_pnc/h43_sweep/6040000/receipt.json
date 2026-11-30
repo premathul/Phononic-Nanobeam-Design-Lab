@@ -1,0 +1,139 @@
+{
+  "pins": {
+    "layout": "f008f4b259ce44f866cfb9df04daa0e39c38ffb62c9967dd8f53c7fd57242f8f",
+    "lead": "cfaff6235201edc5b971904b62b5c17b4eaaac2467e3c0655a84d70d4cd73833",
+    "mode_anchors": "e4ee13fc5172b84cf230032d78e74632567c9a8ad2dbe9c1a7ec2c7ac3045d17",
+    "source": "ae9d97f49e84d9b471382f114d3a3caf767864bae2267d0a1cc99b2a6ae46110",
+    "frequency_kHz": 6040000
+  },
+  "raw_sha256": "dc9621b3a06b562af48ede747eaf22099717f4a2530de969c6c6bae59a135141",
+  "results": {
+    "0": {
+      "straight": {
+        "full_unitarity_defect": 1.5169123166712781e-12,
+        "radiating_residual": 1.8347840471132976e-14,
+        "all_mode_phase_error": 0.0010951483827753492,
+        "left": {
+          "intended": 0.9999999999997335,
+          "transmitted": 0.9999999999999887,
+          "reflected": 1.034659674004502e-14,
+          "other_mode_T": 2.550314587e-13,
+          "extra_T": 1.5063799078999983e-28,
+          "extra_R": 5.723672592285894e-29
+        },
+        "right": {
+          "intended": 0.999999999999742,
+          "transmitted": 0.9999999999999971,
+          "reflected": 1.0346595632773544e-14,
+          "other_mode_T": 2.55031451777946e-13,
+          "extra_T": 1.39179892858338e-29,
+          "extra_R": 1.5260190772976078e-28
+        }
+      },
+      "extensional": [
+        7,
+        7,
+        13048812.723707505,
+        1.0
+      ],
+      "extra": [
+        0,
+        0,
+        2898369.6815996217,
+        1.0
+      ],
+      "taper": {
+        "full_unitarity_defect": 1.0812789917361851e-11,
+        "radiating_residual": 1.3230963335041488e-14,
+        "left": {
+          "intended": 0.878939659920812,
+          "transmitted": 0.926746239849679,
+          "reflected": 0.07325376015029254,
+          "other_mode_T": 0.047806579928866874,
+          "extra_T": 4.049264627155993e-10,
+          "extra_R": 6.447331351057277e-10
+        },
+        "right": {
+          "intended": 0.8789396599208396,
+          "transmitted": 0.9266667396327121,
+          "reflected": 0.0733332603672859,
+          "other_mode_T": 0.047727079711872386,
+          "extra_T": 1.461479919287499e-09,
+          "extra_R": 2.3743042092769255e-10
+        }
+      }
+    },
+    "45": {
+      "straight": {
+        "full_unitarity_defect": 4.103923768240063e-12,
+        "radiating_residual": 1.2718299278635686e-14,
+        "all_mode_phase_error": 0.0008059358203491017,
+        "left": {
+          "intended": 0.9999999999999862,
+          "transmitted": 0.9999999999999863,
+          "reflected": 1.7800577375170856e-14,
+          "other_mode_T": 1.3514763999492459e-16,
+          "extra_T": 3.1131951653684074e-17,
+          "extra_R": 2.3827536945521552e-17
+        },
+        "right": {
+          "intended": 0.9999999999999813,
+          "transmitted": 0.9999999999999815,
+          "reflected": 1.7800579256770808e-14,
+          "other_mode_T": 1.351476023282242e-16,
+          "extra_T": 3.113200542882462e-17,
+          "extra_R": 2.3827473667940438e-17
+        }
+      },
+      "extensional": [
+        8,
+        8,
+        13987119.031822596,
+        1.0
+      ],
+      "extra": [
+        0,
+        0,
+        3206166.8153092363,
+        1.0
+      ],
+      "taper": {
+        "full_unitarity_defect": 3.4359764615604117e-12,
+        "radiating_residual": 1.591901631314342e-14,
+        "left": {
+          "intended": 0.8670016795360674,
+          "transmitted": 0.9266246473646806,
+          "reflected": 0.07337535263532381,
+          "other_mode_T": 0.05962296782861315,
+          "extra_T": 0.030782571059720598,
+          "extra_R": 0.04565174345445938
+        },
+        "right": {
+          "intended": 0.8670016795360694,
+          "transmitted": 0.9266119848639524,
+          "reflected": 0.07338801513605449,
+          "other_mode_T": 0.059610305327882945,
+          "extra_T": 0.030799468945251478,
+          "extra_R": 0.04570465351432756
+        }
+      }
+    }
+  },
+  "section_pins": {
+    "k00.npz": "c096a616fb19c74edc5a5f5b61a613684de5e89f2228b3a92ef56e775f038c18",
+    "k01.npz": "b5ff383a31ebc5a03035a1acebf2c04c20aba565ac1255990feffc0630b0a2e1",
+    "k02.npz": "ecdb04acd31462b2b385071828ac7e8f75f57a4fd4007ca8c7daf5d544aca524",
+    "k03.npz": "1af7ee028b8298689d6e98f06d54879da2cd7c16640122a4225e981c0c0edf01",
+    "k04.npz": "83f230d75fafa5830619585b17425cca90e8550906b43b01b9d37723429f32ff",
+    "k05.npz": "1e30a1cc43b509e2452f6a7d93bfc1dd72b950c732921dce6d3f063dd1d1a675",
+    "k06.npz": "5a8d48024f310245a0b35e9e79e5b6661f9d889591256f81e066e659eb9b5751",
+    "k07.npz": "5edaec106e93e5d85ca8218f784d45787b5d8fe4bdd333c543f08e1d13179f58",
+    "k08.npz": "2a5a1e6f9a5fe594f14d1107e37e8be129dc7c46b26ba5facdf2b64c3c8eddeb",
+    "k09.npz": "fef3a3d00f37c24c335cc49b1fa90d5904ad6e8a18a8da150f80691c7b4b544e",
+    "k10.npz": "a4994dd12b15de05b3348ff52874683e68ab33c90330c1c25f2f6270fcf712d4",
+    "k11.npz": "b949ab3b8cb1468369cf6ffd647f606ab7d185ef17ab8510902019ce83d42241",
+    "k12.npz": "735af1b3a18979b328446d2612b46cdd2454a3a1098430d64e86bbae23f91c34",
+    "k13.npz": "beaba44d5c6d034e2402de0a3158c7777266282e4b6e00cc510911db2bd60c88",
+    "k14.npz": "bdd8703cebeb1e13f1e6393c947e3e018a1ff4ce712d9be79d20067e8d9ccd9c"
+  }
+}
