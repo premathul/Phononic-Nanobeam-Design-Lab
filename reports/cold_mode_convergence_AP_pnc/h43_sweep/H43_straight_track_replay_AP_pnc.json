@@ -1,0 +1,45 @@
+{
+  "scope": "Mesh-discrete raw replay. Baseline phase proxy is complex through-amplitude distance, not a certified phase error.",
+  "matched_pairs": 81,
+  "launches": 324,
+  "partial": false,
+  "track_sha256": "fca5243531ad4fc21981ff517ff602672970d56750631e3fa03379cd110b1535",
+  "maxima": {
+    "intended_defect": {
+      "value": 3.133049375492192e-13,
+      "frequency_Hz": 6070000000,
+      "angle_degrees": 0,
+      "side": "left"
+    },
+    "transmitted_defect": {
+      "value": 1.4099832412739488e-13,
+      "frequency_Hz": 6140000000,
+      "angle_degrees": 45,
+      "side": "right"
+    },
+    "reflected": {
+      "value": 1.2694353727369482e-13,
+      "frequency_Hz": 6145000000,
+      "angle_degrees": 45,
+      "side": "left"
+    },
+    "other_forward": {
+      "value": 2.6190161150907443e-13,
+      "frequency_Hz": 6060000000,
+      "angle_degrees": 0,
+      "side": "left"
+    },
+    "phase_proxy_complex_distance": {
+      "value": 0.0011723142953199784,
+      "frequency_Hz": 6200000000,
+      "angle_degrees": 0,
+      "side": "left"
+    }
+  },
+  "rank_change_5900_to_5905": {
+    "correct_intended": 0.9999999999999316,
+    "obsolete_readout_power": 4.6587383168602034e-23,
+    "wrong_matched_pair_power": 0.9999999999996614,
+    "obsolete_readout_upper_bound": 3.623060092565182e-14
+  }
+}
