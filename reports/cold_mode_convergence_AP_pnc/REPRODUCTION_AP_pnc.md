@@ -20,6 +20,44 @@ The replayer checks raw hashes, mode count, power balance, power reciprocity of 
 
 The 6.0075 and 6.0125 GHz H43 refinements, which are kept out of the baseline, are in [the near-6.010 GHz folder](frequency_refinement/near6010/). Unpack both tarballs into one empty scratch directory; run the folder's `replay_h43_halfstep_6010_AP_pnc.py` with its `leads` directory and the two extracted frequency directories as arguments. Add the sweep directory to `PYTHONPATH` for the shared replayer. The independent edge reconstruction is in [contrast_edge](contrast_edge/). Its original meshes and independently reconstructed meshes are not asserted to be byte identical.
 
+## Replay the local frequency refinements
+
+From this report directory, replay the off-grid pairs without adding them to the uniform grid:
+
+```bash
+set -e
+export PYTHONPATH="$PWD/h43_sweep${PYTHONPATH:+:$PYTHONPATH}"
+scratch=$(mktemp -d)
+for spec in '6010 6007500 6012500' '6050 6047500 6052500'; do
+  read -r center f0 f1 <<< "$spec"
+  near="frequency_refinement/near$center"
+  mkdir "$scratch/raw$center"
+  for f in "$f0" "$f1"; do
+    tar xzf "$near/H43_halfstep_${f}_AP_pnc.tar.gz" -C "$scratch/raw$center"
+  done
+  python "$near/replay_h43_halfstep_${center}_AP_pnc.py" "$near/leads" \
+    "$scratch/raw$center/$f0" "$scratch/raw$center/$f1" > "$scratch/h43_$center.json"
+  cmp "$scratch/h43_$center.json" "$near/H43_halfstep_${center}_replay_AP_pnc.json"
+done
+```
+
+For the H34 fine panel, the strict verifier accepts any subset of sealed points. For example, use the same scratch directory to check the first two archives:
+
+```bash
+near=frequency_refinement/near6010
+mkdir "$scratch/rawfine"
+for f in 6007500 6010000; do
+  tar xzf "$near/H34_feature_${f}_AP_pnc.tar.gz" -C "$scratch/rawfine"
+done
+python "$near/replay_h34_feature_reconstructed_AP_pnc.py" "$near" \
+  b737af3dc888eb8ce437025fc22fa0c53c6b2ea91d6a9c4561d99cb9eb51335d \
+  85823e53a5246096826044c5b31d0b009b7eea1b8e68c123e963c30b25afec0b \
+  "$scratch/rawfine/6007500" "$scratch/rawfine/6010000" > "$scratch/h34_subset.json"
+cmp "$scratch/h34_subset.json" "$near/H34_feature_2point_replay_AP_pnc.json"
+```
+
+The section JSON receipts and the final matrices are archived; replay does not regenerate the large intermediate section matrices. The H34 reconstruction driver is separate from the raw-matrix replay.
+
 ## Reconstructing the FEM inputs
 
 The [source bundle](cold_fem_source_AP_pnc.tar.gz) contains the exact driver, geometry, finite-element dependencies written for this project, and small reference inputs. Extract into an empty directory and check `sha256sum -c SHA256SUMS_AP_pnc.txt` there before running. Preserve the paths in the archive. This archive does not bundle system libraries. The verified numerical environment used Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, scikit-fem 12.0.2, and a Gmsh 4.15.2 Python wrapper bound to the **native** libgmsh 4.13.1. The included native smoke receipt records its SHA-256, options, geometry and Jacobian checks. A newer native Gmsh version can generate a different topology even with identical wrapper settings.
