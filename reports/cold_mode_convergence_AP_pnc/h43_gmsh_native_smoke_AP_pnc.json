@@ -1,0 +1,44 @@
+{
+  "wrapper_version": "4.15.2",
+  "wrapper_sha256": "f4b0935cebde899750293d87a643090e5ea33c9b18d249267f507db68a0e01c3",
+  "python": "3.12.14",
+  "source_sha256": "50d93b31281f1539762ebddd62bd19791365f82218e28f55206b4781fd483410",
+  "layout_sha256": "f008f4b259ce44f866cfb9df04daa0e39c38ffb62c9967dd8f53c7fd57242f8f",
+  "native_runtime": {
+    "dimension": 2,
+    "actual_native_SONAME": "libgmsh.so.4.13.1",
+    "native_sha256": "78b65882edf0a73067226c3960684e4aacb77743d1452a138b6daccf5fd68148",
+    "general_version": "4.13.1",
+    "options": {
+      "General.NumThreads": 1.0,
+      "Mesh.Algorithm": 6.0,
+      "Mesh.RandomSeed": 1.0,
+      "Mesh.ElementOrder": 1.0,
+      "Mesh.MeshSizeMin": 0.0,
+      "Mesh.MeshSizeMax": 0.043000000000000003,
+      "Mesh.MeshSizeFromPoints": 0.0,
+      "Mesh.MeshSizeFromCurvature": 0.0,
+      "Mesh.MeshSizeExtendFromBoundary": 0.0
+    }
+  },
+  "generation_count": 1,
+  "section": {
+    "section_nm": [
+      550.0,
+      275.0,
+      250.00000000000003
+    ],
+    "tetrahedra": 6246,
+    "sidewall_triangles": 240,
+    "edge_nodes": 400,
+    "max_span_deg": 9.000000000000052,
+    "radial_node_residual_nm": 5.293955920339377e-14,
+    "relative_volume_error": 1.2420162387449807e-07,
+    "volume_m3": 5.0091267700181967e-20,
+    "engineering_vertex_preconditioned_J_perturbation": 0.33842503091030696,
+    "quadratic_x_radial_arc_bound_nm": 0.00014848182745164543,
+    "coordinates_sha256": "03195a16a64dbc5f172904178d0cb02cbf50482cf2b667d7e7e5c138367cff9b",
+    "connectivity_sha256": "345183513a56614d98c3cff63698f40c660d09dff7ff09b7c5f66878569280bf"
+  },
+  "pin_match": true
+}
