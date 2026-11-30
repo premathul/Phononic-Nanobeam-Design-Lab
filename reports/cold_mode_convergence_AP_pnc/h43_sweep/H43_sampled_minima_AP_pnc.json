@@ -1,0 +1,155 @@
+{
+  "scope": "H43 sampled minima, not poles, linewidths or a continuum bound.",
+  "samples": 81,
+  "partial": false,
+  "eligible_triplet_centers_per_cut": 79,
+  "cuts": {
+    "[100]": [
+      {
+        "frequency_Hz": 6010000000,
+        "intended": 0.6406782118278893,
+        "depth": 0.13999937659801764,
+        "reflected_increment": 0.06597887001372324,
+        "other_forward_increment": 0.07402050658431292,
+        "signed_contrast_dB": 1.309263667714888,
+        "triplet_raw_sha256": [
+          "6e3def05342734ef3700f715ab4a25d356ffc0e518d8b3fa1b492c798c468827",
+          "ccb16decfe3d66059a445a58f09ef4e95a66b1365b79044307767a7e38d8e522",
+          "2a20d4a71ef9bf577f16d801a2884bd93df25df283fa82ce7123fc39c9652590"
+        ]
+      },
+      {
+        "frequency_Hz": 6050000000,
+        "intended": 0.7915096146344811,
+        "depth": 0.06057747148315096,
+        "reflected_increment": 0.03504658616804565,
+        "other_forward_increment": 0.025530885315046437,
+        "signed_contrast_dB": 0.40490870842764104,
+        "triplet_raw_sha256": [
+          "821a8d7f6fe27f582a0cf3ffa7986e90fd6791d8288fcd8610e79813d699cee3",
+          "62bd39360d323931ba95fe3531f3481196765eccb6abbabac11a7c6dbc174eda",
+          "bbd823cbc2994f4973403eebe9d1af9eceeeedd7aa7b8ca63f24f22cd6517ef1"
+        ]
+      },
+      {
+        "frequency_Hz": 6175000000,
+        "intended": 0.3914186096655142,
+        "depth": 0.03867134011271067,
+        "reflected_increment": 0.025333516341996543,
+        "other_forward_increment": 0.013337823770747215,
+        "signed_contrast_dB": 3.53464098933952,
+        "triplet_raw_sha256": [
+          "484005fbe0657c69b59c7af3d944a4bd772677079dc0eeaa6b49ece9546dedc5",
+          "7f5ccc340b386f815fb9eb3000159ebffbdd658ba915b164d32a43570419ca80",
+          "b29f0a3891488c4ccde05e3b9b9037d0632740fe9f8c76e3d7d35ce5a1a95717"
+        ]
+      },
+      {
+        "frequency_Hz": 5900000000,
+        "intended": 0.0039915994705955965,
+        "depth": 0.0017967454458991299,
+        "reflected_increment": 0.0021295075837292066,
+        "other_forward_increment": -0.00033276213670981394,
+        "signed_contrast_dB": 23.254724840017587,
+        "triplet_raw_sha256": [
+          "a6259f61f49457bdd3eb3826af6b033b58db27f430161d65fcae9553bfed53ef",
+          "ab14ff25b16e42cc1b510e184ddee3bff9711ed7790801b009e14d2fdb94ab2a",
+          "a57b8d0fdcc339ea256875562ffb719cbfdd591de44585702f97489044ffb667"
+        ]
+      },
+      {
+        "frequency_Hz": 6105000000,
+        "intended": 0.9256448153832413,
+        "depth": 0.0005547273096440097,
+        "reflected_increment": 0.0003479617214517741,
+        "other_forward_increment": 0.00020676558821197677,
+        "signed_contrast_dB": -0.21393651505673128,
+        "triplet_raw_sha256": [
+          "653d7afee73ca9b80c402b2c7cbb88dc00c683a11162ac669f960fe716b796a5",
+          "03f0ce8c8182753682772e99035f42538d778069d638c930f47dad3ba99bbe02",
+          "468fe3a6dae0e01d475c26ec6db36535f3f12bc68d4b2a3b52fc4c90f60303bf"
+        ]
+      }
+    ],
+    "[110]": [
+      {
+        "frequency_Hz": 5830000000,
+        "intended": 0.8161268081734546,
+        "depth": 0.002669666464746201,
+        "reflected_increment": 0.003106851798250626,
+        "other_forward_increment": -0.00043718533345898924,
+        "signed_contrast_dB": 15.255113313368362,
+        "triplet_raw_sha256": [
+          "62ee5ac14d1d418bfb60c7a23eefd02b3083466931acbb4313e6ff278c35ce67",
+          "76e2607b631f52f8fcacbcdb099fcdc4d05e1dee67e00f87ab824baa1298320d",
+          "855102e1de0d14d0e80bc8e120ceb0e04d97c1031b72c3e7ee8d774510b8db63"
+        ]
+      },
+      {
+        "frequency_Hz": 5855000000,
+        "intended": 0.8222149250754517,
+        "depth": 0.0010319350218438439,
+        "reflected_increment": 0.0007418668801747602,
+        "other_forward_increment": 0.0002900681416617146,
+        "signed_contrast_dB": 11.211965855859741,
+        "triplet_raw_sha256": [
+          "efbe5d6edacfd3fed8bc6cdcb6bca2cd5a004899c97a6e12667894320ee6e2a3",
+          "63e642302986c95de4d680ed032065c10fdbc57aef119b3825224b259e540a28",
+          "db277f73cfb3e2c59fc4efbf1d3e7e3afcc7361884fd27bdabca8f1303f3183b"
+        ]
+      },
+      {
+        "frequency_Hz": 6195000000,
+        "intended": 0.8721779847245728,
+        "depth": 0.000777266586082348,
+        "reflected_increment": 0.0006527057760549876,
+        "other_forward_increment": 0.00012456081004813546,
+        "signed_contrast_dB": 1.0988526972637123,
+        "triplet_raw_sha256": [
+          "c32e22d18513bca0dd6ad3762dc5cfccf05b29b765a738db797f795020ba6f92",
+          "7eb89327869e16b9d58c0380efed65d422a7e5c82267b89ef3ae423633755254",
+          "b0f7439107b5045b5401b791a37995fab68678218eb1cf212c7e17bd09a5eb25"
+        ]
+      },
+      {
+        "frequency_Hz": 5990000000,
+        "intended": 0.8617999365649365,
+        "depth": 0.00040589936238644153,
+        "reflected_increment": 0.0004941926255162266,
+        "other_forward_increment": -8.829326312870256e-05,
+        "signed_contrast_dB": 0.876692604136921,
+        "triplet_raw_sha256": [
+          "c0bf6b4474f002c6306b981d29d10ee205504ad6d4b3d1ab20f8d8cd0e954756",
+          "f24607dc8590c874a053dab3feb792827050d771ce0a781a4b97ee869eda9a4d",
+          "c5486357daaf6c226fad4ee8c7a62853ad5f3fcbe023f84840d527d2013178b6"
+        ]
+      },
+      {
+        "frequency_Hz": 6110000000,
+        "intended": 0.8809953481981386,
+        "depth": 0.00028565405664460197,
+        "reflected_increment": 0.00017604111197544459,
+        "other_forward_increment": 0.00010961294468581073,
+        "signed_contrast_dB": -0.2194849818118882,
+        "triplet_raw_sha256": [
+          "03f0ce8c8182753682772e99035f42538d778069d638c930f47dad3ba99bbe02",
+          "468fe3a6dae0e01d475c26ec6db36535f3f12bc68d4b2a3b52fc4c90f60303bf",
+          "21cf8cf933e0eab985525469070d2fd3a7809f56b127ca374f96945ea96f498e"
+        ]
+      },
+      {
+        "frequency_Hz": 6030000000,
+        "intended": 0.8658237573948744,
+        "depth": 0.00024264580095634258,
+        "reflected_increment": 3.338564394173016e-05,
+        "other_forward_increment": 0.00020926015698469191,
+        "signed_contrast_dB": -0.14208940182232688,
+        "triplet_raw_sha256": [
+          "746f2e79c9e3f4067090d0546a39a599481dc9568a89542e907d5cca317cf454",
+          "494168259f73ed16100951bbc55c27948a736cd0a5dc2f313b0e1ff0e943c813",
+          "791849f573e4ad7d9a73ff0e2d9ecf11193ee15982af0ce9f53fe1dc90cf6144"
+        ]
+      }
+    ]
+  }
+}
