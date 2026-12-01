@@ -41,22 +41,33 @@ for spec in '6010 6007500 6012500' '6050 6047500 6052500'; do
 done
 ```
 
-For the H34 fine panel, the strict verifier accepts any subset of sealed points. For example, use the same scratch directory to check the first two archives:
+For the full H34 fine panel and its figure, use the same scratch directory:
 
 ```bash
 near=frequency_refinement/near6010
 mkdir "$scratch/rawfine"
-for f in 6007500 6010000; do
+for f in 6005000 6007500 6010000 6012500 6015000; do
   tar xzf "$near/H34_feature_${f}_AP_pnc.tar.gz" -C "$scratch/rawfine"
 done
 python "$near/replay_h34_feature_reconstructed_AP_pnc.py" "$near" \
   b737af3dc888eb8ce437025fc22fa0c53c6b2ea91d6a9c4561d99cb9eb51335d \
   85823e53a5246096826044c5b31d0b009b7eea1b8e68c123e963c30b25afec0b \
-  "$scratch/rawfine/6007500" "$scratch/rawfine/6010000" > "$scratch/h34_subset.json"
-cmp "$scratch/h34_subset.json" "$near/H34_feature_2point_replay_AP_pnc.json"
+  "$scratch/rawfine/"{6005000,6007500,6010000,6012500,6015000} > "$scratch/h34_full.json"
+cmp "$scratch/h34_full.json" "$near/H34_feature_5point_replay_AP_pnc.json"
+python "$near/plot_near6010_AP_pnc.py" --out "$scratch/figure" \
+  --baseline h43_sweep/{6005000,6010000,6015000} \
+  --halfstep "$scratch/h43_6010.json" --h34 "$scratch/h34_full.json"
 ```
 
 The section JSON receipts and the final matrices are archived; replay does not regenerate the large intermediate section matrices. The H34 reconstruction driver is separate from the raw-matrix replay.
+
+The contrast-threshold figure is regenerated with:
+```bash
+python contrast_edge/plot_target_contrast_AP_pnc.py \
+  h43_sweep/h43_sampled_targets_AP_pnc.csv \
+  contrast_edge/H34_reconstructed_edge_replay_AP_pnc.json \
+  --out "$scratch/figure"
+```
 
 ## Reconstructing the FEM inputs
 
