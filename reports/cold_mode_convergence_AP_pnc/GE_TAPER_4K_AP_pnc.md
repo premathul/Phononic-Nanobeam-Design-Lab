@@ -56,6 +56,10 @@ On the complete five-point grid, the [100] intended power falls from 73.8475% at
 
 At 6.0475/6.0500/6.0525 GHz, [100] intended powers are 82.9276%/79.1510%/78.1785%. The center is not a sampled local minimum on the 2.5 MHz grid, so the earlier 5 MHz dip does not establish a distinct resonance at 6.050 GHz.
 
+## Spatial diagnostic at the [100] notch
+
+A [three-sample axial field check](spatial_field_AP_pnc/README_AP_pnc.md) separates the notch's transport signature from central storage. At 6.010 GHz, both H43 and H34 place the largest section-averaged energy density approximately 4 µm from the center. The central 1 µm holds only 2.84% and 2.52% of patterned-beam energy, respectively. On H34, moving from 6.015 to 6.010 GHz raises total stored energy per incident power by 2.91× but the central integral by only 1.46%. The [plotted profile](spatial_field_AP_pnc/comparison_mesh_AP_pnc.png) therefore does not support identifying this driven feature as a centrally localized cavity under the tested launch. The peak amplitude is mesh-sensitive, and this diagnostic neither identifies all cavity poles nor evaluates qubit coupling.
+
 ## Separate 1 GHz mirror control
 
 A [distinct matched study with nominal cubic Ge](https://github.com/premathul/Phononic-Nanobeam-Design-Lab/tree/e92c9ec0fb5c66355837bfd6818bcad1e010ceba/reports/mirror_mode_exchange_AP_pnc) shows that adding cells from one to eight increases power in an exchanged reflected branch from 0.8476% to 37.2102%. The two branches are ranks 3 and 5 by signed-direction wavenumber magnitude. This is fixed-mesh, mode-selective reflection, not absorption, a complete bandgap, or part of the 4.2 K taper data.

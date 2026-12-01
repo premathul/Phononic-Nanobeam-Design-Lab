@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "script": "f86993b9ebc61eb35f2c0c7dde84acf8cd7a40b9f8ccaa3a56d0b0a6dc52a448",
+    "reference": "a6c45e0cb90e2db5349f220e1b45b196907d4b4cce5e339f3a95a0e7cfeeeb11",
+    "source": {
+      "layout": "f008f4b259ce44f866cfb9df04daa0e39c38ffb62c9967dd8f53c7fd57242f8f",
+      "lead": "cfaff6235201edc5b971904b62b5c17b4eaaac2467e3c0655a84d70d4cd73833",
+      "mode_anchors": "e4ee13fc5172b84cf230032d78e74632567c9a8ad2dbe9c1a7ec2c7ac3045d17",
+      "source": "e08cfba5512b9cff1c12c089f39d30e2deed8009c87bc64223bb1dc02501a51b",
+      "frequency_kHz": 6010000
+    }
+  },
+  "sha": {
+    "energies.csv": "5a4c8cee6b3db6cede28ab3bddd90bf079762bb8c657135b3c3faf952806de45"
+  },
+  "end_residual": 1.666393787605148e-14,
+  "scattering_power_vector_error": 1.0083360746384133e-12,
+  "complex_scattering_vector_error": 5.32109787142866e-12,
+  "interface_residual": 3.0799821529596627e-13,
+  "uniform_analytic_energy_ns": 5.671407086060005,
+  "scope": "One real frequency, one [100] launch. No pole, Q, strain-at-dot, or mesh convergence claim. Uniform reference is the pure SAFE Bloch mode."
+}
