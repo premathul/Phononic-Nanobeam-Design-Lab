@@ -16,3 +16,36 @@ From this directory, run `python passive_coupled_bound_AP_pnc.py 6000000` with P
 Partition the propagating ports into retained and extra channels. Let the incoming extra amplitudes be a, the outgoing extra amplitudes b = v + H a, and the measured amplitude t + u a. A linear passive return a = G b with operator norm at most one can realize a value of a if and only if ||a|| ≤ ||v + H a||. Necessity follows from contractivity, and sufficiency follows by taking G = a b†/||b||² (taking G = 0 if b = 0). With Q = I − H†H positive definite, completing the square turns the inequality into an ellipsoid; its complex-linear image under t + u a is a disc. The nearest and farthest distances of that disc from zero give the power extremes after squaring. The extremizing contractions may differ by launch and cut. No assumption about consistency of a return across frequency is made.
 
 The independent solve for the endpoints uses the outgoing-wave unknowns rather than the ellipsoid coordinates; the maximum retained-plus-absorbed flux defect at this frequency is below 2.42 × 10⁻¹¹. The [100] minimum differs from its matched value by less than 7 × 10⁻⁹ in absolute power fraction. This numerical tolerance is not a discretization-error or experimental-interface bound.
+
+## Sweep-wide sampled check
+
+The same passive-return envelope was replayed against **all 81** sealed H43
+paired matrices (5.80–6.20 GHz, 5 MHz) and both launch directions. The [point
+table](sampled_load_screen_AP_pnc.csv) reports signed intended-power contrast
+[110]/[100] and the [110] intended-power range. Each endpoint is pointwise;
+it need not be produced by one load at every frequency or by the same load
+for both cuts. Infinite contrast bounds encode a zero attainable denominator
+or numerator, not a divergent physical signal.
+
+Within 5.9–6.1 GHz the six matched-passing samples remain passing for every
+allowed return at H43/20×3. At 34 of the 35 matched-failing samples the 10 dB
+target is impossible for all allowed returns; the largest upper bound in
+that group is 8.71525 dB at 5.935 GHz. The sole H43 exception is 5.930 GHz
+(9.03576–10.09485 dB). Using the independent H34/22×4 matrices at that point,
+the range is 8.74276–9.80093 dB and [110] intended power remains
+74.7737–95.4038%. Thus even the most favorable passive load on the extra
+channel does not rescue this refined point. The 0.19907 dB margin is a
+discrete-model result, not a continuum error bound.
+
+These are sampled ideal-planar-lead termination checks, not a continuous
+band, a fabricated-device result, or a reconstruction of historical modal
+truncation. The fully matched matrices remain the physical baseline.
+The worst retained-plus-absorbed flux defect at the reconstructed endpoints
+was below 6.10e-9 for H43 and 2.55e-11 at the H34 holdout.
+
+Replay from the repository root (Python 3 + NumPy), and compare numerically
+with the committed CSV; last digits can differ by BLAS implementation:
+
+```sh
+python3 reports/cold_mode_convergence_AP_pnc/extra_channel_passive_return_AP_pnc/replay_sampled_load_screen_AP_pnc.py > /tmp/sampled_load_screen_AP_pnc.csv
+```

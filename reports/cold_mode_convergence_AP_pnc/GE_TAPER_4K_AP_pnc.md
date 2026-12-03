@@ -62,7 +62,7 @@ A [three-sample axial field check](spatial_field_AP_pnc/README_AP_pnc.md) separa
 
 ## 6.000 GHz: sensitivity to returning power from the extra lead modes
 
-A [replay with the complete scattering matrix](extra_channel_passive_return_AP_pnc/README_AP_pnc.md) changes the extra-channel terminations while leaving the retained ports and finite-element model fixed. Independent passive return for either cut, even allowing coupling between the extra ports, cannot raise [110]/[100] intended-power contrast above 1.232 dB at 6.000 GHz on H43. This is a termination-sensitivity diagnostic, not a replay of a historical truncated radiation basis.
+A [replay with the complete scattering matrix](extra_channel_passive_return_AP_pnc/README_AP_pnc.md) changes the extra-channel terminations while leaving the retained ports and finite-element model fixed. Independent passive return for either cut, even allowing coupling between the extra ports, cannot raise [110]/[100] intended-power contrast above 1.232 dB at 6.000 GHz on H43. This is a termination-sensitivity diagnostic, not a replay of a historical truncated radiation basis. An [81-frequency replay](extra_channel_passive_return_AP_pnc/sampled_load_screen_AP_pnc.csv) rules out rescue at 34 of 35 failing H43 target samples under this load class. The one marginal exception, 5.930 GHz, also falls short on the finer H34/22×4 mesh (maximum 9.801 dB). This result is pointwise, not a continuum bandwidth or mesh-error bound.
 
 ## Separate 1 GHz mirror control
 
