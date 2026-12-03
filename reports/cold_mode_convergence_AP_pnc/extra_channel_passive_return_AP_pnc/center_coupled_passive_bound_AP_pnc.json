@@ -1,0 +1,43 @@
+{
+  "matrix_sha256": "efa7f0db0de2e07f43e0d03e67f279c37c4f06e3566b05f40d76e48151917d58",
+  "cases": {
+    "0": [
+      {
+        "intended_power_lower": 0.7413929350733484,
+        "intended_power_upper": 0.741392950354948,
+        "matched_power": 0.7413929420083983,
+        "max_flux_closure_defect": 2.418555424952564e-11
+      },
+      {
+        "intended_power_lower": 0.741392935073417,
+        "intended_power_upper": 0.7413929503550155,
+        "matched_power": 0.7413929420084665,
+        "max_flux_closure_defect": 2.417948571231032e-11
+      }
+    ],
+    "45": [
+      {
+        "intended_power_lower": 0.5398252270568764,
+        "intended_power_upper": 0.9844416181994325,
+        "matched_power": 0.8632878481614717,
+        "max_flux_closure_defect": 1.5733158257288717e-12
+      },
+      {
+        "intended_power_lower": 0.5398252270569103,
+        "intended_power_upper": 0.9844416181994378,
+        "matched_power": 0.8632878481614874,
+        "max_flux_closure_defect": 1.5577029038691197e-12
+      }
+    ]
+  },
+  "contrast_dB": [
+    [
+      -1.3779527605984936,
+      1.2314152242051273
+    ],
+    [
+      -1.377952760598617,
+      1.231415224204748
+    ]
+  ]
+}
